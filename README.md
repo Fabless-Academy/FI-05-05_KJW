@@ -12,7 +12,7 @@
 
 ## 🛠️ Skill
 - Languages : ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-- EDA & Circuit Tools : ![Virtuoso](https://img.shields.io/badge/Virtuoso-8B1E24?style=flat) ![Spectre](https://img.shields.io/badge/Spectre-005A9C?style=flat) ![Calibre](https://img.shields.io/badge/Calibre-1F6FEB?style=flat)
+- EDA & Circuit Tools : ![Virtuoso](https://img.shields.io/badge/Virtuoso-8B1E24?style=flat) ![Spectre](https://img.shields.io/badge/Spectre-005A9C?style=flat) ![Calibre](https://img.shields.io/badge/Calibre-1F6FEB?style=flat) ![AutoCAD](https://img.shields.io/badge/AutoCAD-E51050?style=flat&logo=autocad&logoColor=white) ![PSpice](https://img.shields.io/badge/PSpice-4A5568?style=flat) ![Oscilloscope](https://img.shields.io/badge/Oscilloscope-0F766E?style=flat)
 - OS & Tools : ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat&logo=arduino&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 ## 💻 Activities
