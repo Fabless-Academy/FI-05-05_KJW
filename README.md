@@ -58,5 +58,4 @@
 
 ---
 ## 📫 Contact
-- Phone: 010-2449-0439
 - E-mail: jw0430aa@naver.com
